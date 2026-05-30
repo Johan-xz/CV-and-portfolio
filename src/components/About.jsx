@@ -4,17 +4,18 @@ export default function About() {
       <h2>About me</h2>
       <div className="about-grid">
         <div>
-          <p>I am a Machine Learning and Data enthusiast with experience building models and data products end-to-end. I enjoy working on applied ML problems, model deployment, and communicating results through visualizations and clean reports.</p>
+          <p>I'm a full-stack engineer with deep expertise in AI/ML systems, backend development, and data analysis. I build production-ready solutions from research to deployment, with a focus on scalability, reliability, and clear communication.</p>
           <ul>
-            <li>Experience: ML models, data pipelines, dashboards</li>
-            <li>Education: [Your degree / bootcamp]</li>
-            <li>Contact: <a href="mailto:johanglgzz@gmail.com">johanglgzz@gmail.com</a></li>
+            <li><strong>AI/ML:</strong> Computer vision, NLP, recommendation systems, transformers</li>
+            <li><strong>Backend:</strong> Python, FastAPI, Java, Spring Boot, REST APIs, system design</li>
+            <li><strong>Data:</strong> ETL pipelines, analytics, SQL, visualization</li>
+            <li><strong>DevOps:</strong> Docker, CI/CD, MLOps, monitoring</li>
           </ul>
         </div>
         <div>
           <div className="card small">
-            <h4>Quick facts</h4>
-            <p className="muted">Open to collaborations on ML, data engineering and visualization projects.</p>
+            <h4>What I deliver</h4>
+            <p className="muted">End-to-end solutions: from model research and prototyping to production APIs, data pipelines, and monitoring dashboards.</p>
           </div>
         </div>
       </div>

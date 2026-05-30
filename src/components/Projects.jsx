@@ -2,7 +2,7 @@ import { useState } from 'react'
 import ProjectCard from './ProjectCard'
 import projects from '../data/projects'
 
-const CATEGORIES = ['All', 'ML', 'AI', 'Data']
+const CATEGORIES = ['All', 'AI', 'ML', 'Backend', 'Data']
 
 export default function Projects() {
   const [category, setCategory] = useState('All')
@@ -11,7 +11,7 @@ export default function Projects() {
   return (
     <section id="projects" className="container">
       <h2>Projects</h2>
-      <p className="muted">A selection of projects in Machine Learning, Artificial Intelligence and Data.</p>
+      <p className="muted">AI, ML, Backend systems, and Data Analysis projects—from research to production.</p>
 
       <div className="filters">
         {CATEGORIES.map(cat => (
